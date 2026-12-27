@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.6] - 2026-12-26
+
+### Changed
+
+- Enabled `CentralPackageTransitivePinningEnabled` and updated NuGet package dependencies in `Directory.Packages.props`.
+- Separated `System.Text.Json` and `AWSSDK.SQS` package pins by target framework (`net9.0` vs. `net10.0`) to keep `net9.0` compatibility without `11.0.x` TFM support warnings and patch `System.Text.Json` vulnerabilities (`GHSA-jhxf-6qff-p2jg`, `GHSA-mr7c-36pq-2g89`).
+
 ## [3.0.5] - 2026-11-01
 
 ### Changed
